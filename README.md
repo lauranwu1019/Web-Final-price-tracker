@@ -24,8 +24,8 @@ node -v
 
 ```bash
 cd ~/Downloads
-git clone https://github.com/Ming2345345/apple-price-tracker.git
-cd apple-price-tracker
+git clone https://github.com/lauranwu1019/Web-Final-price-tracker.git
+cd Web-Final-price-tracker
 ```
 
 ### 3. 安裝套件並啟動
@@ -55,19 +55,3 @@ npm start
 | 安裝時出現 `npm warn deprecated` | 這是警告，可以忽略 |
 | `EADDRINUSE` | 3000 已被占用，改用 `PORT=3001 npm start`，再開 http://localhost:3001 |
 | 想回到初始資料 | 停止網站，刪除 `data.db`，重新啟動 |
-
-## 用 Claude 接手
-
-`CLAUDE.md` 寫了作業要求、目前進度和待辦事項，換一個 Claude 帳號也能接手。
-
-- **Claude Code**：在專案資料夾執行 `claude`，它會自動讀取 `CLAUDE.md`。
-- **Claude 桌面版 App**：開新對話，從「+」選單選「Add folder」加入專案資料夾。
-
-然後貼上這句話：
-
-> 請先讀 CLAUDE.md 和 docs/guide.md，告訴我目前進度，再帶我完成待辦事項的第一項。
-
-## 文件
-
-- [作業說明與教學](docs/guide.md)
-- [給 Claude 的交接說明](CLAUDE.md)
