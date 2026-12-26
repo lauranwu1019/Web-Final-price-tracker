@@ -1,0 +1,8 @@
+[
+  {"type": "page", "product": "MacBook Air 13吋 M5", "spec": "16GB / 512GB", "platform": "Apple 官網", "url": "https://www.apple.com/tw/shop/buy-mac", "cardLink": "/shop/buy-mac/macbook-air", "pricePattern": "MacBook Air[^$]{0,60}NT\\$([\\d,]+)"},
+  {"type": "page", "product": "MacBook Air 13吋 M5", "spec": "16GB / 512GB", "platform": "momo", "url": "https://www.momoshop.com.tw/product/15182115", "mustInclude": ["MacBook Air", "M5", "16G/512G"]},
+  {"type": "store", "product": "MacBook Air 13吋 M5", "spec": "16GB / 512GB", "platform": "PChome", "url": "https://24h.pchome.com.tw/store/DYAJIR"},
+  {"type": "page", "product": "iPad Air 11吋 M4", "spec": "128GB Wi-Fi", "platform": "Apple 官網", "url": "https://www.apple.com/tw/shop/buy-ipad/ipad-air", "pricePattern": "128GB(?:(?!行動網路)[^$]){0,120}NT\\$([\\d,]+)"},
+  {"type": "page", "product": "iPad Air 11吋 M4", "spec": "128GB Wi-Fi", "platform": "momo", "url": "https://www.momoshop.com.tw/product/15472908", "mustInclude": ["iPad Air", "11吋", "WiFi/128G"]},
+  {"type": "store", "product": "iPad Air 11吋 M4", "spec": "128GB Wi-Fi", "platform": "PChome", "url": "https://24h.pchome.com.tw/store/DYAJF2"}
+]

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>果價觀測站｜Apple 商品物價追蹤</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>果價觀測站</h1>
+    <p>比較 iPad Air 與 MacBook Air 入門款在 Apple 官網與其他購物平台的價格</p>
+  </header>
+
+  <main>
+    <section aria-label="查價">
+      <div id="tabs" role="group" aria-label="選擇商品"></div>
+      <div id="result"></div>
+    </section>
+
+    <section aria-labelledby="chart-title">
+      <h2 id="chart-title">價格走勢</h2>
+      <div id="legend"></div>
+      <div id="chart"></div>
+    </section>
+
+    <section aria-labelledby="summary-title">
+      <h2 id="summary-title">我的 Apple 通膨率</h2>
+      <div id="basket"></div>
+    </section>
+
+    <section aria-labelledby="form-title">
+      <h2 id="form-title">新增價格</h2>
+      <form id="price-form">
+        <label>日期 <input type="date" name="date" required></label>
+        <label>商品名稱 <input type="text" name="product" list="product-list" maxlength="100" placeholder="iPad Air 11吋 M4" required></label>
+        <label>規格 <input type="text" name="spec" list="spec-list" maxlength="50" placeholder="128GB Wi-Fi"></label>
+        <label>商品價格（元） <input type="number" name="price" min="1" max="10000000" step="1" required></label>
+        <label>平台 <input type="text" name="platform" list="platform-list" maxlength="30" value="Apple 官網" required></label>
+        <button type="submit">新增</button>
+      </form>
+      <datalist id="product-list"></datalist>
+      <datalist id="spec-list"></datalist>
+      <datalist id="platform-list"></datalist>
+      <p id="form-message" role="status"></p>
+    </section>
+
+    <section aria-labelledby="list-title">
+      <div class="section-head">
+        <h2 id="list-title">歷史紀錄</h2>
+        <button type="button" id="crawl" class="secondary">抓取最新價格</button>
+      </div>
+      <p id="crawl-message" role="status"></p>
+      <div class="filters">
+        <input type="search" id="q" placeholder="搜尋，例如 ipad" aria-label="搜尋商品或規格">
+        <select id="category" aria-label="篩選類別">
+          <option value="">全部類別</option>
+          <option>平板</option><option>筆電</option><option>其他</option>
+        </select>
+        <select id="platform" aria-label="篩選平台"><option value="">全部平台</option></select>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th data-sort="date"><button type="button">日期</button></th>
+              <th data-sort="product"><button type="button">商品名稱</button></th>
+              <th data-sort="spec"><button type="button">規格</button></th>
+              <th data-sort="platform"><button type="button">平台</button></th>
+              <th data-sort="price" class="num"><button type="button">價格</button></th>
+              <th data-sort="change" class="num"><button type="button">與前次相比</button></th>
+              <th>來源</th><th></th>
+            </tr>
+          </thead>
+          <tbody id="rows"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

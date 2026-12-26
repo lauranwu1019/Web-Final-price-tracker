@@ -1,0 +1,69 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: #f4f4f2; color: #1c1c1a; line-height: 1.6;
+  font-family: system-ui, -apple-system, "PingFang TC", "Noto Sans TC", "Noto Sans CJK TC", sans-serif;
+}
+header, main { max-width: 1000px; margin: 0 auto; padding: 0 16px; }
+header { padding-top: 32px; }
+h1 { margin: 0; font-size: 2rem; }
+h2 { margin: 0 0 12px; font-size: 1.2rem; }
+header p { margin: 4px 0 20px; color: #04051C; }
+section { background: #fcfcfb; border: 1px solid #dededa; border-radius: 8px; padding: 20px; margin-bottom: 16px; }
+.section-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 12px; flex-wrap: wrap; }
+.section-head h2 { margin: 0; }
+
+#tabs { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 8px; margin-bottom: 20px; }
+#tabs button { font-size: 1.1rem; font-weight: 700; padding: 12px; }
+#tabs button { background: transparent; color: #1c1c1a; border: 1px solid #8a8a83; }
+#tabs button[aria-pressed="true"] { background: #1c1c1a; color: #fff; border-color: #1c1c1a; }
+#result { border-top: 1px solid #dededa; padding-top: 20px; }
+#result h2 { margin-bottom: 4px; }
+.lowest { margin: 0 0 12px; color: #CE0000; }
+.lowest strong { font-size: 2.4rem; line-height: 1.2; margin-right: 8px; }
+.offers { list-style: none; margin: 0 0 12px; padding: 0; }
+.offers li { display: grid; grid-template-columns: 1fr auto auto; gap: 4px 16px; align-items: center; border-top: 1px solid #e6e6e2; padding: 10px 0; }
+.offers b { font-size: 1.15rem; font-variant-numeric: tabular-nums; }
+.offers small { display: block; color: #55554f; }
+.offers a { display: inline-block; padding: 10px 4px; }
+.offers .stale b { color: #6b6b65; font-weight: 400; }
+.others { margin: 0; font-size: .9rem; color: #55554f; }
+th[data-sort] button { background: none; border: 0; color: inherit; padding: 0; font-weight: inherit; white-space: nowrap; }
+th[data-sort] button::after { content: "↕"; margin-left: 4px; color: #8a8a83; }
+th[aria-sort="ascending"] button::after { content: "▲"; color: inherit; }
+th[aria-sort="descending"] button::after { content: "▼"; color: inherit; }
+#basket strong { font-size: 2.4rem; line-height: 1.2; display: block; }
+#basket p { margin: 0 0 8px; }
+#basket ul { margin: 0; padding-left: 20px; }
+
+#legend { display: flex; gap: 16px; flex-wrap: wrap; font-size: .9rem; }
+#legend i { display: inline-block; width: 16px; height: 3px; margin-right: 6px; vertical-align: middle; }
+#chart { position: relative; }
+#chart svg { display: block; width: 100%; height: auto; }
+#chart text { font-size: 12px; fill: #55554f; }
+#chart .hit { fill: transparent; cursor: pointer; }
+#tip { position: absolute; pointer-events: none; background: #1c1c1a; color: #fff; padding: 6px 10px; border-radius: 4px; font-size: .85rem; white-space: nowrap; transform: translate(-50%, -130%); }
+
+input, select, button { font: inherit; min-height: 44px; padding: 8px 10px; border-radius: 6px; }
+input, select { border: 1px solid #8a8a83; background: #fff; color: inherit; max-width: 100%; }
+button { border: 1px solid #1c1c1a; background: #1c1c1a; color: #fff; cursor: pointer; padding: 8px 20px; }
+button.secondary { background: transparent; color: #1c1c1a; }
+#crawl, #price-form button { border-color: #FF7F50; background: #FF7F50; color: #fff; }
+button.delete { border: 0; background: transparent; color: #a32020; padding: 4px 8px; }
+button:disabled { opacity: .5; cursor: wait; }
+:focus-visible { outline: 3px solid #2a78d6; outline-offset: 2px; }
+form { display: grid; grid-template-columns: 150px 1.6fr 1.2fr 1fr 1fr auto; gap: 12px; align-items: end; }
+form label { display: grid; gap: 4px; font-size: .9rem; min-width: 0; }
+form input { width: 100%; }
+.filters { display: flex; gap: 12px; margin-bottom: 12px; flex-wrap: wrap; }
+.filters input { flex: 1; min-width: 180px; }
+[role="status"] { margin: 8px 0; min-height: 1.6em; white-space: pre-line; }
+#crawl-message:empty { display: none; }
+
+.table-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; }
+th, td { text-align: left; padding: 6px 10px; border-bottom: 1px solid #e6e6e2; white-space: nowrap; }
+.num { text-align: right; font-variant-numeric: tabular-nums; }
+.up { color: #a32020; }
+.down { color: #1a6b34; }
+
+@media (max-width: 760px) { form { grid-template-columns: 1fr 1fr; } form button { grid-column: 1 / -1; } }

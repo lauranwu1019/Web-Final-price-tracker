@@ -1,0 +1,17 @@
+[
+  {"date": "2026-06-24", "product": "MacBook Air 13吋 M5", "spec": "16GB / 512GB", "platform": "Apple 官網", "price": 35900, "source": "https://tech.udn.com/tech/amp/story/123152/9588999"},
+  {"date": "2026-06-24", "product": "iPad Air 11吋 M4", "spec": "128GB Wi-Fi", "platform": "Apple 官網", "price": 19900, "source": "https://tech.udn.com/tech/amp/story/123152/9588999"},
+  {"date": "2026-06-26", "product": "MacBook Air 13吋 M5", "spec": "16GB / 512GB", "platform": "Apple 官網", "price": 42900, "source": "https://tech.udn.com/tech/amp/story/123152/9588999"},
+  {"date": "2026-06-26", "product": "iPad Air 11吋 M4", "spec": "128GB Wi-Fi", "platform": "Apple 官網", "price": 24900, "source": "https://tech.udn.com/tech/amp/story/123152/9588999"},
+  {"date": "2026-11-29", "product": "iPad Air 11吋 M4", "spec": "128GB Wi-Fi", "platform": "PChome", "price": 22911, "source": "https://24h.pchome.com.tw/prod/DYAJF2-1900K7A2W"},
+  {"date": "2026-12-16", "product": "MacBook Air 13吋 M5", "spec": "16GB / 512GB", "platform": "momo", "price": 39999, "source": "https://www.momoshop.com.tw/product/15182115"},
+  {"date": "2026-12-17", "product": "iPad Air 11吋 M4", "spec": "128GB Wi-Fi", "platform": "PChome", "price": 23900, "source": "https://24h.pchome.com.tw/prod/DYAJF2-1900K7A2W"},
+  {"date": "2026-12-20", "product": "iPad Air 11吋 M4", "spec": "128GB Wi-Fi", "platform": "Apple 官網", "price": 24900, "source": "https://www.apple.com/tw/shop/buy-ipad/ipad-air"},
+  {"date": "2026-12-24", "product": "MacBook Air 13吋 M5", "spec": "16GB / 512GB", "platform": "Apple 官網", "price": 42900, "source": "https://www.apple.com/tw/shop/buy-mac/macbook-air"},
+  {"date": "2026-12-24", "product": "MacBook Air 13吋 M5", "spec": "16GB / 512GB", "platform": "PChome", "price": 40326, "source": "https://24h.pchome.com.tw/prod/DYAJIR-A900K5QKY"},
+  {"date": "2026-12-24", "product": "MacBook Air 13吋 M5", "spec": "16GB / 512GB", "platform": "momo", "price": 41613, "source": "https://www.momoshop.com.tw/product/15182115"},
+  {"date": "2026-12-24", "product": "iPad Air 11吋 M4", "spec": "128GB Wi-Fi", "platform": "Apple 官網", "price": 24900, "source": "https://www.apple.com/tw/shop/buy-ipad/ipad-air"},
+  {"date": "2026-12-24", "product": "iPad Air 11吋 M4", "spec": "128GB Wi-Fi", "platform": "PChome", "price": 23900, "source": "https://24h.pchome.com.tw/prod/DYAJF2-1900K7A2W"},
+  {"date": "2026-12-26", "product": "MacBook Air 13吋 M5", "spec": "16GB / 512GB", "platform": "momo", "price": 41613, "source": "https://www.momoshop.com.tw/product/15182115"},
+  {"date": "2026-12-26", "product": "iPad Air 11吋 M4", "spec": "128GB Wi-Fi", "platform": "momo", "price": 22900, "source": "https://www.momoshop.com.tw/product/15472908"}
+]
