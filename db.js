@@ -1,8 +1,11 @@
 // 資料庫層：只有這個檔案會直接碰 SQLite
+const fs = require('fs');
 const path = require('path');
 const sqlite3 = require('sqlite3');
 
-const DB_FILE = process.env.DB_FILE || path.join(__dirname, 'data.db');
+const dataDir = process.env.WEBSITE_SITE_NAME ? '/home/data' : __dirname;
+const DB_FILE = process.env.DB_FILE || path.join(dataDir, 'data.db');
+fs.mkdirSync(path.dirname(DB_FILE), { recursive: true });
 const db = new sqlite3.Database(DB_FILE);
 
 // sqlite3 套件是 callback 寫法，包成 Promise 後就能用 async / await
