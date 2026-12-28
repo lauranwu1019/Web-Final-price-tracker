@@ -1,6 +1,6 @@
 # 果價觀測站
 
-比較 iPad Air 與 MacBook Air 入門款在 Apple 官網、momo、PChome 的價格，並計算自己的通膨率。
+比較 iPad Air 與 MacBook Air 入門款在 Apple 官網及其他線上購物通路的價格，並計算自己的通膨率。
 使用 HTML / CSS / JavaScript、Express.js、SQLite。
 
 ![首頁](docs/images/01-home.png)
